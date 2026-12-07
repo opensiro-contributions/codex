@@ -50,7 +50,7 @@
 **Validation state:** NOT_RUN
 
 ## 6. Independent paths
-**Original-native contribution:** Possible additive comment on existing RFC; no duplicate issue or code PR. HISTORY_UNVERIFIED due to bounded Discussion scan.
+**Original-native contribution:** Possible additive comment on existing RFC; no duplicate issue or code PR. Bounded scan complete after Upstream #130; existing RFC is the proposed comment channel, not a new Issue.
 **Profile / Skills:** No change.
 **Domain fork:** None.
 
@@ -60,7 +60,7 @@ NOT_MEASURED. Matched manual reconciliation versus native two-goal fixture.
 ## 8. Decision / handoff
 **Proposal-stage decision:** GO
 **Research disposition:** NEEDS_EVIDENCE
-**Decision reason / next permitted step:** Plausible scoped constructor; native tests and complete history outstanding. No public action.
+**Decision reason / next permitted step:** Plausible scoped constructor; native tests outstanding; bounded history and existing-channel review recorded in roadmap.md. Exact approval/recheck required. No public action.
 **Agent/developer handoff:** [constructor-sufficiency.md](constructor-sufficiency.md)
 **Rights and publication:** Apache-2.0; original welcomes issues/discussion, not external code PRs; fork ACTIVE/ALLOW, Issues disabled.
 **AI disclosure:** AI-assisted research; no implementation or tests claimed.

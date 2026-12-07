@@ -17,7 +17,7 @@ PLAN_ONLY · **DRAFT — NOT PUBLISHED**
 **Closest existing solution:** GoalService and automatic continuation check status and deferral; trusted config constrains access, not autonomous mission choice.
 **Relevant original Issues/PRs:** https://github.com/openai/codex/issues/65305 ; https://github.com/openai/codex/pull/30604 head 4f9870ea143b272929d0d8672ad0a403a359af19 concerns permission context.
 **On-top distinctness:** Native mission decision and revision-bound downstream admission, not permission snapshot or external custody.
-**Source ambiguity / rights blockers:** HISTORY_UNVERIFIED, bounded GraphQL Discussion scan; original does not accept external code PRs; fork Issues disabled.
+**Source ambiguity / rights blockers:** Bounded scan complete after Upstream #130; comment-channel novelty not certified by generic classifier; original does not accept external code PRs; fork Issues disabled.
 
 ## 3. Minimal complete S5 first-party C construction
 **Required property:** Developer composes an autonomous bounded mission decision owner with actual operational effect and feedback.
@@ -46,7 +46,7 @@ Host authenticates configured actor using trusted project identity and revocable
 **Validation state:** NOT_RUN
 **Ownership of truth:** Index historical vector only; original source owns runtime facts; proposed design.
 **Cost status:** NOT_MEASURED
-**Next permitted action:** Internal research only; resolve history and native evidence before public approval request.
+**Next permitted action:** Exact comment review and owner consent after persisted-case gate; no implementation or publication.
 **Human backlink:** [issue.md](issue.md)
 **case receipt:** [roadmap.md](roadmap.md)
 **AI disclosure:** AI-assisted hypothesis; no implementation, tests, maintainer acceptance or measured benefit claimed.
