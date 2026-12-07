@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "20261207T113844Z--codex-project-policy-roadmap",
+  "recorded_at": "2026-12-07T11:38:44Z",
+  "actor": "OpenSiro Roadmap agent (AI-assisted)",
+  "kind": "REVIEW",
+  "decision": "GO / NEEDS_EVIDENCE (PLAN_ONLY); HISTORY_UNVERIFIED",
+  "evidence_urls": [
+    "https://github.com/opensiro-contributions/codex/commit/40c53673ea3b2cc85433357d582c7eb6cb58bc7e",
+    "https://github.com/openai/codex/issues/65305",
+    "https://github.com/openai/codex/commit/ccb6f95ebe53faf249a778b4f93302331774b1ea"
+  ],
+  "note": "Verified canonical case and structural preflight. Discussion history bound reached; draft only. Fork Issues disabled; no public outreach, tests, product changes or regrade.",
+  "next_action": "Resolve history gate and reassess live source; no approval request until verified."
+}
